@@ -1,18 +1,18 @@
-<h1 align="center">Wagner de Melo</h1>
-
 <p align="center">
-  <b>Analista de Qualidade de Software Sênior</b><br>
-  Engenharia de Qualidade · Automação E2E · Performance · IA aplicada à qualidade<br>
-  Pernambuco, Brasil · mais de 7 anos em testes de software
+  <img src="assets/banner.svg" alt="Wagner de Melo, Analista de Qualidade de Software Sênior" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/wagnermelos/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/wagnermelos/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Wagner%20de%20Melo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://claude.ai/artifact/MSsE6AomPoB8DPCmq8atXA"><img alt="Repositório de Testes QARENA" src="https://img.shields.io/badge/Reposit%C3%B3rio%20de%20Testes-QARENA-2dd4bf?style=for-the-badge&logoColor=white"></a>
+  <a href="https://github.com/wagnermsilva?tab=repositories"><img alt="Repositórios" src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
+
+<p align="center">Pernambuco, Brasil · mais de 7 anos em testes de software</p>
 
 ---
 
-## Sobre
+## Sobre mim
 
 Trabalho com qualidade de software de ponta a ponta: do entendimento do requisito ao teste automatizado que roda no pipeline. Não me limito a executar testes. Analiso risco, investigo a causa de falhas, automatizo o que se repete e deixo evidência do que foi validado.
 
@@ -20,94 +20,78 @@ Uso inteligência artificial como ferramenta de engenharia de qualidade. Constru
 
 Pós-graduado em **Inteligência Artificial** e em **Gestão da Qualidade de Software**.
 
+- 🧪 Automação E2E com **Cypress**, Page Object e evidência por passo
+- ⚡ Testes de performance com **k6**: smoke, carga, estresse, pico e resistência
+- 🔎 Investigação de falhas: erro do teste, bug ou requisito pouco claro
+- 🤖 Skills e automações com **Claude Code**, sempre com revisão humana
+- 📄 Relatórios de execução com evidências, para mostrar o que passou e o que ficou pendente
+- 🔌 Testes de API e integrações com Postman, Swagger e SoapUI
+
+---
+
 ## Como a qualidade acontece no meu trabalho
 
-```mermaid
-flowchart TD
-    A[Requisito ou tela] --> B[Explorar o ambiente real]
-    B --> C[Mapear cenários e riscos]
-    C --> D[Automatizar o que se repete]
-    D --> E[Executar até ficar estável]
-    E --> F[Evidência por passo]
-    F --> G[Relatório com o que passou, o que falhou e o que ficou pendente]
-    G --> H[Achados para o time]
-    H -.->|regressão| D
-```
-
-Dois princípios guiam esse fluxo: seletor só entra depois de visto no ambiente real, e o que não foi validado aparece no relatório como pendente.
+<p align="center"><img src="assets/ciclo-qualidade.svg" alt="Do requisito ao relatório: explorar, mapear riscos, automatizar, executar, evidenciar e reportar" width="100%"></p>
 
 ## Investigação de uma falha
 
-```mermaid
-flowchart TD
-    A[Teste falhou] --> B{Falha do teste ou do sistema?}
-    B -->|Seletor, tempo, dado| C[Corrigir o teste e rodar de novo]
-    B -->|Comportamento do sistema| D[Reproduzir manualmente]
-    D --> E[Registrar passos, esperado, obtido e evidência]
-    E --> F{O que o requisito diz?}
-    F -->|Contraria| G[Bug]
-    F -->|Não está claro| H[Dúvida para o time]
-    F -->|Está de acordo| I[Comportamento esperado]
-```
+<p align="center"><img src="assets/investigacao-falha.svg" alt="Falha do teste ou do sistema: corrigir o teste ou reproduzir e registrar o achado" width="100%"></p>
 
 ## IA no ciclo de teste
 
-```mermaid
-flowchart LR
-    S[Skill com o padrão do projeto] --> C[Claude Code escreve o teste]
-    C --> R[Execução real]
-    R --> V{Verde?}
-    V -->|Não| X[Ajuste por causa raiz]
-    X --> R
-    V -->|Sim| E[Evidências e relatório]
-    E --> H[Revisão humana antes de entrar no projeto]
-```
-
-A IA acelera a escrita e a repetição. A decisão sobre o que testar, o que é bug e o que entra no projeto continua sendo minha.
+<p align="center"><img src="assets/ia-no-ciclo.svg" alt="Skill, Claude Code, execução real, evidências e revisão humana" width="100%"></p>
 
 ---
 
 ## Competências
 
-### Inteligência artificial aplicada à qualidade
+### 🤖 Inteligência artificial aplicada à qualidade
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=anthropic&logoColor=white)
 Claude e Claude Code · skills · automação assistida por IA · engenharia de prompts · geração de evidências e relatórios
 
-### Automação de testes
+### 🧪 Automação de testes
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 Cypress · Page Object · `cy.session` · BDD e Gherkin · evidência por passo
 
-### Testes de API e backend
+### 🔌 Testes de API e backend
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
 REST · Postman · Swagger · SoapUI · validação de integrações
 
-### Performance e CI/CD
+### ⚡ Performance e CI/CD
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 k6 (smoke, carga, estresse, pico e resistência) · GitHub Actions · Bitbucket Pipelines
 
-### Dados e monitoramento
+### 📊 Dados e monitoramento
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 SQL · Oracle · MongoDB · Grafana · Metabase · Amplitude (uso profissional, sem projeto público)
 
-### Engenharia e estratégia de qualidade
+### 🧭 Engenharia e estratégia de qualidade
 Planejamento de testes · análise de riscos · testes exploratórios · regressão · E2E · gestão de defeitos · documentação · Scrum e Kanban · Jira, Azure DevOps, Xray e Zephyr
 
 ---
 
-## Projetos
+## Projetos em destaque
 
-| Projeto | Problema que resolve | Como funciona | Validação |
-|---|---|---|---|
-| [qarena-cypress-framework](https://github.com/wagnermsilva/qarena-cypress-framework) | Mostrar um framework E2E organizado, em vez de scripts soltos | Page Object em classes, `cy.session`, massa de dados gerada e evidência por passo, contra o ambiente público [QARENA](https://qarenaqa.vercel.app/) | Executado localmente: 12 de 16 cenários passam; 4 falham de propósito, porque o ambiente contraria os requisitos que o próprio QARENA publica. O CI roda o spec Home |
-| [claude-code-skill-cypress-e2e](https://github.com/wagnermsilva/claude-code-skill-cypress-e2e) | Cada pedido de teste ao Claude Code sair num estilo diferente | Skill com o fluxo do projeto e templates de Page Object, spec e evidência | Templates validados por sintaxe; a skill ainda não foi medida com avaliações automatizadas |
-| [k6-performance-profiles](https://github.com/wagnermsilva/k6-performance-profiles) | Testar performance sem apontar carga para ambiente de terceiros | Cinco perfis de carga, jornada de compra e trava de segurança contra alvo remoto, com API fictícia local | Executado localmente: smoke completo; carga, estresse, pico e resistência em escala reduzida |
-| [Repositório de Testes QARENA](https://claude.ai/artifact/MSsE6AomPoB8DPCmq8atXA) | Cenários e evidências espalhados | Página interativa com cenários, evidências e achados, em modo claro e escuro | 16 cenários e 4 achados da execução de 16/12/2026 |
-| [evidence-report-generator](https://github.com/wagnermsilva/evidence-report-generator) | Evidências por passo espalhadas em pastas de prints | Lê a pasta `Área / Cenário / NN - passo.png` e um JSON de resultados e gera um relatório HTML com resumo, filtro e tema claro e escuro, sem dependências | Executado em 16/12/2026 sobre 11 cenários e 14 prints do framework QARENA (7 passaram, 4 falharam), com os caminhos de erro testados; sem testes automatizados |
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/wagnermsilva/qarena-cypress-framework"><img src="assets/proj-framework.svg" alt="qarena-cypress-framework" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/wagnermsilva/claude-code-skill-cypress-e2e"><img src="assets/proj-skill.svg" alt="claude-code-skill-cypress-e2e" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/wagnermsilva/k6-performance-profiles"><img src="assets/proj-k6.svg" alt="k6-performance-profiles" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/wagnermsilva/evidence-report-generator"><img src="assets/proj-relatorio.svg" alt="evidence-report-generator" width="100%"></a></td>
+  </tr>
+</table>
 
+Além dos repositórios, mantenho o [Repositório de Testes QARENA](https://claude.ai/artifact/MSsE6AomPoB8DPCmq8atXA): uma página interativa com 16 cenários, evidências por passo e os 4 achados da execução de 16/12/2026, em modo claro e escuro.
+
+**Sobre os resultados:** o ambiente QARENA é público e traz bugs plantados de propósito. Os 4 cenários que falham no framework contrariam requisitos que o próprio QARENA publica, e estão documentados. No k6, só o smoke rodou completo; os outros perfis rodaram em escala reduzida contra uma API fictícia local. A skill ainda não foi medida com avaliações automatizadas.
+
+---
 
 ## Como trabalho
 
