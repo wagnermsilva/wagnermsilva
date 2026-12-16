@@ -23,7 +23,7 @@ Pós-graduado em **Inteligência Artificial** e em **Gestão da Qualidade de Sof
 ## Como a qualidade acontece no meu trabalho
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Requisito ou tela] --> B[Explorar o ambiente real]
     B --> C[Mapear cenários e riscos]
     C --> D[Automatizar o que se repete]
