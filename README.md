@@ -106,8 +106,8 @@ Planejamento de testes · análise de riscos · testes exploratórios · regress
 | [claude-code-skill-cypress-e2e](https://github.com/wagnermsilva/claude-code-skill-cypress-e2e) | Cada pedido de teste ao Claude Code sair num estilo diferente | Skill com o fluxo do projeto e templates de Page Object, spec e evidência | Templates validados por sintaxe; a skill ainda não foi medida com avaliações automatizadas |
 | [k6-performance-profiles](https://github.com/wagnermsilva/k6-performance-profiles) | Testar performance sem apontar carga para ambiente de terceiros | Cinco perfis de carga, jornada de compra e trava de segurança contra alvo remoto, com API fictícia local | Executado localmente: smoke completo; carga, estresse, pico e resistência em escala reduzida |
 | [Repositório de Testes QARENA](https://claude.ai/artifact/MSsE6AomPoB8DPCmq8atXA) | Cenários e evidências espalhados | Página interativa com cenários, evidências e achados, em modo claro e escuro | 16 cenários e 4 achados da execução de 16/12/2026 |
+| [evidence-report-generator](https://github.com/wagnermsilva/evidence-report-generator) | Evidências por passo espalhadas em pastas de prints | Lê a pasta `Área / Cenário / NN - passo.png` e um JSON de resultados e gera um relatório HTML com resumo, filtro e tema claro e escuro, sem dependências | Executado em 16/12/2026 sobre 11 cenários e 14 prints do framework QARENA (7 passaram, 4 falharam), com os caminhos de erro testados; sem testes automatizados |
 
-Em preparação, com publicação só depois de executado: geração de relatório de execução a partir das evidências.
 
 ## Como trabalho
 
