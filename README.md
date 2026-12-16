@@ -39,9 +39,10 @@ Pós-graduado em **Inteligência Artificial** e em **Gestão da Qualidade de Sof
 
 | Projeto | O que mostra | Situação |
 |---|---|---|
-| [qarena-cypress-framework](https://github.com/wagnermsilva/qarena-cypress-framework) | Framework Cypress com Page Object, `cy.session`, massa de dados gerada e evidência por passo, usando o QARENA como ambiente de demonstração | Em validação (spec Home executado; Cadastro e Login aguardando execução) |
+| [qarena-cypress-framework](https://github.com/wagnermsilva/qarena-cypress-framework) | Framework Cypress com Page Object, `cy.session`, massa de dados gerada e evidência por passo, usando o QARENA como ambiente de demonstração | Em validação (spec Home passou localmente e no CI; Cadastro e Login aguardando execução) |
+| [claude-code-skill-cypress-e2e](https://github.com/wagnermsilva/claude-code-skill-cypress-e2e) | Skill de Claude Code que orienta automação E2E em Cypress com padrão de projeto, mais templates | Publicada; a skill ainda não foi medida com avaliações automatizadas |
 
-Outros projetos em preparação, com publicação apenas depois de executados e validados: perfis de teste de carga com k6, skill de Claude Code para criar automação Cypress no padrão, e geração de evidências e relatórios de execução de testes.
+Outros projetos em preparação, com publicação apenas depois de executados e validados: perfis de teste de carga com k6 e geração de evidências e relatórios de execução de testes.
 
 ## Como trabalho
 
