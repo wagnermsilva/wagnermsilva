@@ -2,7 +2,7 @@
 
 **Analista de Qualidade de Software Sênior** · Engenharia de Qualidade · Automação de testes · IA aplicada à qualidade
 
-Pernambuco, Brasil · 10 anos em testes de software
+Pernambuco, Brasil · mais de 7 anos em testes de software
 
 ---
 
