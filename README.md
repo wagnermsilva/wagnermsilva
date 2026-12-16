@@ -46,31 +46,56 @@ Pós-graduado em **Inteligência Artificial** e em **Gestão da Qualidade de Sof
 ## Competências
 
 ### 🤖 Inteligência artificial aplicada à qualidade
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=anthropic&logoColor=white)
-Claude e Claude Code · skills · automação assistida por IA · engenharia de prompts · geração de evidências e relatórios
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white)
+![Skills](https://img.shields.io/badge/Skills-7C3AED?style=flat)
+![Engenharia de Prompts](https://img.shields.io/badge/Engenharia%20de%20Prompts-7C3AED?style=flat)
+![Automação assistida por IA](https://img.shields.io/badge/Automa%C3%A7%C3%A3o%20assistida%20por%20IA-7C3AED?style=flat)
+![Evidências e Relatórios](https://img.shields.io/badge/Evid%C3%AAncias%20e%20Relat%C3%B3rios-7C3AED?style=flat)
 
 ### 🧪 Automação de testes
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-Cypress · Page Object · `cy.session` · BDD e Gherkin · evidência por passo
+![BDD e Gherkin](https://img.shields.io/badge/BDD%20e%20Gherkin-23D96C?style=flat&logo=cucumber&logoColor=white)
+![Page Object](https://img.shields.io/badge/Page%20Object-334155?style=flat)
+![cy.session](https://img.shields.io/badge/cy.session-334155?style=flat)
+![Evidência por passo](https://img.shields.io/badge/Evid%C3%AAncia%20por%20passo-334155?style=flat)
 
 ### 🔌 Testes de API e backend
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
-REST · Postman · Swagger · SoapUI · validação de integrações
+![SoapUI](https://img.shields.io/badge/SoapUI-6CB33F?style=flat)
+![REST](https://img.shields.io/badge/REST-334155?style=flat)
+![Validação de integrações](https://img.shields.io/badge/Valida%C3%A7%C3%A3o%20de%20integra%C3%A7%C3%B5es-334155?style=flat)
 
 ### ⚡ Performance e CI/CD
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-k6 (smoke, carga, estresse, pico e resistência) · GitHub Actions · Bitbucket Pipelines
+![Bitbucket Pipelines](https://img.shields.io/badge/Bitbucket%20Pipelines-0052CC?style=flat&logo=bitbucket&logoColor=white)
+![Smoke](https://img.shields.io/badge/Smoke-334155?style=flat)
+![Carga](https://img.shields.io/badge/Carga-334155?style=flat)
+![Estresse](https://img.shields.io/badge/Estresse-334155?style=flat)
+![Pico](https://img.shields.io/badge/Pico-334155?style=flat)
+![Resistência](https://img.shields.io/badge/Resist%C3%AAncia-334155?style=flat)
 
 ### 📊 Dados e monitoramento
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-SQL · Oracle · MongoDB · Grafana · Metabase · Amplitude (uso profissional, sem projeto público)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat&logo=metabase&logoColor=white)
+![Amplitude](https://img.shields.io/badge/Amplitude-1E61F0?style=flat)
 
 ### 🧭 Engenharia e estratégia de qualidade
-Planejamento de testes · análise de riscos · testes exploratórios · regressão · E2E · gestão de defeitos · documentação · Scrum e Kanban · Jira, Azure DevOps, Xray e Zephyr
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat)
+![Xray](https://img.shields.io/badge/Xray-0052CC?style=flat&logo=jira&logoColor=white)
+![Zephyr](https://img.shields.io/badge/Zephyr-172B4D?style=flat&logo=atlassian&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-334155?style=flat)
+![Kanban](https://img.shields.io/badge/Kanban-334155?style=flat)
+
+Planejamento de testes · análise de riscos · testes exploratórios · regressão · E2E · gestão de defeitos · documentação
 
 ---
 
