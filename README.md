@@ -42,8 +42,9 @@ Pós-graduado em **Inteligência Artificial** e em **Gestão da Qualidade de Sof
 | [qarena-cypress-framework](https://github.com/wagnermsilva/qarena-cypress-framework) | Framework Cypress com Page Object, `cy.session`, massa de dados gerada e evidência por passo, usando o QARENA como ambiente de demonstração | Executado localmente: 12 de 16 cenários passam; 4 falham de propósito, porque o ambiente contraria os requisitos que o próprio QARENA publica (detalhado no README). CI roda o spec Home |
 | [claude-code-skill-cypress-e2e](https://github.com/wagnermsilva/claude-code-skill-cypress-e2e) | Skill de Claude Code que orienta automação E2E em Cypress com padrão de projeto, mais templates | Publicada; a skill ainda não foi medida com avaliações automatizadas |
 | [Repositório de Testes QARENA](https://claude.ai/artifact/MSsE6AomPoB8DPCmq8atXA) | Cenários, evidências e achados dos testes do framework: 16 cenários, 4 achados, com modo claro e escuro | Publicado; reflete a execução de 16/12/2026 |
+| [k6-performance-profiles](https://github.com/wagnermsilva/k6-performance-profiles) | Cinco perfis de teste de carga com k6 (smoke, carga, estresse, pico e resistência), jornada de compra e trava de segurança contra alvo remoto | Executado localmente contra uma API fictícia; carga, estresse, pico e resistência em escala reduzida |
 
-Outros projetos em preparação, com publicação apenas depois de executados e validados: perfis de teste de carga com k6 e geração de evidências e relatórios de execução de testes.
+Outro projeto em preparação, com publicação apenas depois de executado e validado: geração de evidências e relatórios de execução de testes.
 
 ## Como trabalho
 
